@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Volumes/1TB_SSD/Projects Ext - Web/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
